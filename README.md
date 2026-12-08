@@ -93,17 +93,23 @@ Home Page
 
 ![Home Page](HOME-PAGE.PNG)
 
-Real-Time Prediction
+Real-Time Prediction Positive
 
-!Real-Time Prediction
+![Real-Time Prediction](REALTIMEPOSITIVE1.PNG)
+![Real-Time Prediction](REALTIMEPOSITIVE2.PNG)
+
+Real-Time Prediction Negative
+![Real-Time Prediction](REALTIMENEGATIVE1.PNG)
+![Real-Time Prediction](REALTIMENEGATIVE2.PNG)
 
 Batch Prediction
 
-!Batch Prediction
+![Batch Prediction](BATCH_PREDICTION.PNG)
 
 Sentiment Analytics
 
-!Sentiment Analytics
+![Sentiment Analytics](SENTIMENT_ANALYTICS1.PNG)
+![Sentiment Analytics](SENTIMENT_ANALYTICS2.PNG)
 
 MLflow Experiments
 
