@@ -1,1 +1,38 @@
-
+databricks-sentiment-intelligence/
+│
+├── notebooks/
+│   ├── 00_project_setup.py
+│   ├── 01_data_ingestion.py
+│   ├── 02_bronze_layer.py
+│   ├── 03_silver_layer.py
+│   ├── 04_exploratory_data_analysis.py
+│   ├── 05_text_preprocessing.py
+│   ├── 06_model_training.py
+│   ├── 07_model_evaluation.py
+│   ├── 08_mlflow_registration.py
+│   └── 09_gold_layer.py
+│
+├── fastapi_app/
+│   ├── main.py
+│   ├── requirements.txt
+│   └── app.yaml
+│
+├── streamlit_app/
+│   ├── app.py
+│   ├── requirements.txt
+│   └── app.yaml
+│
+├── data/
+│   └── sample_reviews.csv
+│
+├── images/
+│   ├── architecture.png
+│   ├── home.png
+│   ├── real_time_prediction.png
+│   ├── batch_prediction.png
+│   ├── sentiment_analytics.png
+│   ├── mlflow_experiments.png
+│   └── model_serving.png
+│
+├── .gitignore
+└── README.md
