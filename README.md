@@ -91,7 +91,7 @@ databricks-sentiment-intelligence/
 
 Home Page
 
-!Home Page
+!HOME-PAGE.PNG
 
 Real-Time Prediction
 
